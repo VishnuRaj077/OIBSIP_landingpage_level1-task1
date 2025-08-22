@@ -1,0 +1,27 @@
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #fafafa;
+  margin: 0;
+  padding: 0;
+}
+header, footer {
+  background: #1d3557;
+  color: #fff;
+  padding: 20px;
+  text-align: center;
+}
+.container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin: 40px auto;
+  max-width: 1000px;
+}
+.feature-card {
+  background: #e9ecef;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+  flex: 1;
+  text-align: center;
+}
